@@ -21,6 +21,7 @@ $ make -j8
 # crossdev -t mipsel-unknown-linux-gnu -v -b --b 2.20.1-r1 --g 4.4.7 --k 3.1 --l 2.10.1-r1 --without-headers
 ```
 It may or may not be more difficult in the other distros. As the last resort one could even try [pre-built MIPS cross-toolchain binaries from CodeSourcery](https://sourcery.mentor.com/GNUToolchain/subscription3130?lite=MIPS).
+
 4. Fetch the latest pixman sources and run its test suite:
 ```sh
 $ git clone git://anongit.freedesktop.org/pixman
